@@ -1,0 +1,24 @@
+name: Deckify
+url: https://github.com/cakelesscoder/deckify
+repoUrl: https://github.com/cakelesscoder/deckify
+platforms:
+  windows: true
+  macos: true
+  linux: true
+api: OpenSubsonic
+description: "A desktop player with a built-in two-deck DJ mode: beat and bar sync, an Auto DJ that mixes your queue on the beat, on-device stem separation, a sampler, MIDI controllers, a phone remote for guests, and Chromecast casting of the live mix. Can also fix album tags from MusicBrainz."
+screenshots:
+  thumbnail: thumbnail.webp
+  gallery:
+    - screen1.webp
+    - screen2.webp
+    - screen3.webp
+    - screen4.webp
+pricing: free
+keywords:
+  - deejay
+  - auto dj
+  - mixing
+  - stems
+  - beatmatch
+  - midi
